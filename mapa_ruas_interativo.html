@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_2b8289cf79ad7bd5d8f41d69f52194d6 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_2b8289cf79ad7bd5d8f41d69f52194d6" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_2b8289cf79ad7bd5d8f41d69f52194d6 = L.map(
+                "map_2b8289cf79ad7bd5d8f41d69f52194d6",
+                {
+                    center: [-20.30294345536081, -45.16425457738095],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_9946e273e25953f70424aad1e53a0f7f = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_9946e273e25953f70424aad1e53a0f7f.addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            var circle_marker_6185d2b6e6c2c7a0b16fa4eefbc796b4 = L.circleMarker(
+                [-20.145642, -44.891301],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            circle_marker_6185d2b6e6c2c7a0b16fa4eefbc796b4.bindTooltip(
+                `<div>
+                     Divinópolis #1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3e9aea5207a8ea30ce7a0a9b43f64605 = L.circleMarker(
+                [-20.14704, -44.891364],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            circle_marker_3e9aea5207a8ea30ce7a0a9b43f64605.bindTooltip(
+                `<div>
+                     Divinópolis #2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_59b207c386755d7c81fc6500d29a85ed = L.circleMarker(
+                [-20.149526, -44.8961],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            circle_marker_59b207c386755d7c81fc6500d29a85ed.bindTooltip(
+                `<div>
+                     Divinópolis #3
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b054145c4d21b18d5c59d76730c244ba = L.circleMarker(
+                [-20.142332, -44.901913],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            circle_marker_b054145c4d21b18d5c59d76730c244ba.bindTooltip(
+                `<div>
+                     Divinópolis #4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_25e358b42edaf18309ccf1cb75069ab8 = L.circleMarker(
+                [-20.146228, -44.886454],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            circle_marker_25e358b42edaf18309ccf1cb75069ab8.bindTooltip(
+                `<div>
+                     Divinópolis #5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0f0454255d617561d4545c9fe0d4c63e = L.circleMarker(
+                [-20.145739, -44.886897],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            circle_marker_0f0454255d617561d4545c9fe0d4c63e.bindTooltip(
+                `<div>
+                     Divinópolis #6
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1f070d4f741371e260a7cbccf185f9dc = L.circleMarker(
+                [-20.140274, -44.892642],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            circle_marker_1f070d4f741371e260a7cbccf185f9dc.bindTooltip(
+                `<div>
+                     Divinópolis #7
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_297cdf47d99f270c73e3b78b64214288 = L.circleMarker(
+                [-20.144072, -44.89538],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            circle_marker_297cdf47d99f270c73e3b78b64214288.bindTooltip(
+                `<div>
+                     Divinópolis #8
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6e09b62d20447d77b68be20b164fe47c = L.circleMarker(
+                [-20.14661, -44.894404],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            circle_marker_6e09b62d20447d77b68be20b164fe47c.bindTooltip(
+                `<div>
+                     Divinópolis #9
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_367e92ffefd1b6d7b6847b15d6b622f1 = L.circleMarker(
+                [-20.143585, -44.893959],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            circle_marker_367e92ffefd1b6d7b6847b15d6b622f1.bindTooltip(
+                `<div>
+                     Divinópolis #10
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_abbb465c27a5e6982c8196b6bbd71267 = L.circleMarker(
+                [-20.143787, -44.889612],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            circle_marker_abbb465c27a5e6982c8196b6bbd71267.bindTooltip(
+                `<div>
+                     Divinópolis #11
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d57b89e9f7208e776267ddf2284d5790 = L.circleMarker(
+                [-20.147061, -44.891233],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            circle_marker_d57b89e9f7208e776267ddf2284d5790.bindTooltip(
+                `<div>
+                     Divinópolis #12
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_af9ca0795447ced289638a6ffeadf515 = L.circleMarker(
+                [-20.149484, -44.896209],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            circle_marker_af9ca0795447ced289638a6ffeadf515.bindTooltip(
+                `<div>
+                     Divinópolis #13
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bcdb16c766a6001e4ec0d8e69e69ce24 = L.circleMarker(
+                [-20.147097, -44.888573],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            circle_marker_bcdb16c766a6001e4ec0d8e69e69ce24.bindTooltip(
+                `<div>
+                     Divinópolis #14
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_269a628768ecb598ffe5566115dd58b6 = L.circleMarker(
+                [-20.140265, -44.892687],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            circle_marker_269a628768ecb598ffe5566115dd58b6.bindTooltip(
+                `<div>
+                     Divinópolis #15
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4ca74666502a9c15454b51e3b810b409 = L.circleMarker(
+                [-20.144689, -44.897844],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            circle_marker_4ca74666502a9c15454b51e3b810b409.bindTooltip(
+                `<div>
+                     Divinópolis #16
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_64701573927baba1121e8a6d636015a8 = L.circleMarker(
+                [-20.146477, -44.889495],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            circle_marker_64701573927baba1121e8a6d636015a8.bindTooltip(
+                `<div>
+                     Divinópolis #17
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_df74362384287ac0e9b86541ce3bd9f8 = L.circleMarker(
+                [-20.144492, -44.895337],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            circle_marker_df74362384287ac0e9b86541ce3bd9f8.bindTooltip(
+                `<div>
+                     Divinópolis #18
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d6965e39304ec27a9af21a10d93f760a = L.circleMarker(
+                [-20.14666, -44.89758],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            circle_marker_d6965e39304ec27a9af21a10d93f760a.bindTooltip(
+                `<div>
+                     Divinópolis #19
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cb680d3348e15b1ee1b37f263ff4ba41 = L.circleMarker(
+                [-20.141044, -44.890264],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            circle_marker_cb680d3348e15b1ee1b37f263ff4ba41.bindTooltip(
+                `<div>
+                     Divinópolis #20
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_97d3ca50600f5eefa7fbfbecaabdad18 = L.circleMarker(
+                [-20.141787, -44.889802],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            circle_marker_97d3ca50600f5eefa7fbfbecaabdad18.bindTooltip(
+                `<div>
+                     Divinópolis #21
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7a59e0e35e83584ff03118d59e40e049 = L.circleMarker(
+                [-20.461592, -45.431943],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            circle_marker_7a59e0e35e83584ff03118d59e40e049.bindTooltip(
+                `<div>
+                     Formiga #1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_56267993875e944a27a0ebbbf5f2fb6e = L.circleMarker(
+                [-20.452915, -45.447786],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            circle_marker_56267993875e944a27a0ebbbf5f2fb6e.bindTooltip(
+                `<div>
+                     Formiga #2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ec24537653313e562f99fdf6af4749bf = L.circleMarker(
+                [-20.466022, -45.431657],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            circle_marker_ec24537653313e562f99fdf6af4749bf.bindTooltip(
+                `<div>
+                     Formiga #3
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_be83429218f1ee773c409f82d4e50f8e = L.circleMarker(
+                [-20.456398, -45.422526],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            circle_marker_be83429218f1ee773c409f82d4e50f8e.bindTooltip(
+                `<div>
+                     Formiga #4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7fb255e848520167be10998cd5691a15 = L.circleMarker(
+                [-20.465172, -45.428991],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            circle_marker_7fb255e848520167be10998cd5691a15.bindTooltip(
+                `<div>
+                     Formiga #5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bf8639691d8005f49d7f85d59c66033b = L.circleMarker(
+                [-20.456942, -45.463846],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            circle_marker_bf8639691d8005f49d7f85d59c66033b.bindTooltip(
+                `<div>
+                     Formiga #6
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1677e0b81e0f776e0c85f2e6e6f4b061 = L.circleMarker(
+                [-20.461742, -45.429249],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            circle_marker_1677e0b81e0f776e0c85f2e6e6f4b061.bindTooltip(
+                `<div>
+                     Formiga #7
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bb0e6080a2c3bc35ef28b7dd0a8f45b1 = L.circleMarker(
+                [-20.466734, -45.42958],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            circle_marker_bb0e6080a2c3bc35ef28b7dd0a8f45b1.bindTooltip(
+                `<div>
+                     Formiga #8
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_6567215db6b07bf987a934ce1e432925 = L.marker(
+                [-20.462225, -45.430508],
+                {
+}
+            ).addTo(map_2b8289cf79ad7bd5d8f41d69f52194d6);
+        
+    
+            var icon_90d9e08292396dd2b55795ca7977e1e9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_6567215db6b07bf987a934ce1e432925.bindTooltip(
+                `<div>
+                     Bem Avaliado
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6567215db6b07bf987a934ce1e432925.setIcon(icon_90d9e08292396dd2b55795ca7977e1e9);
+            
+</script>
+</html>
